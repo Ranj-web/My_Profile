@@ -192,6 +192,21 @@ export default function App() {
           </div>
         </div>
       </main>
+
+      {/* Footer */}
+      <footer className="absolute bottom-4 left-0 right-0 text-center z-10">
+        <p className="text-slate-500 text-sm">
+          © {new Date().getFullYear()} Ranjan Wahengbam. All rights reserved.
+        </p>
+        <a 
+          href="https://github.com/Ranj-web/My_Profile" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="text-emerald-400 text-sm hover:text-emerald-300 transition-colors"
+        >
+          View on GitHub →
+        </a>
+      </footer>
     </div>
   );
 }
